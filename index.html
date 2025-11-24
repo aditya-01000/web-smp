@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMP Muhammadiyah Darul Arqom - Karanganyar</title>
+  
+  <!-- Premium Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  
+  <!-- Bootstrap 5.3.8 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  
+  <!-- Particles -->
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="loader">
+      <div class="gold-ring"></div>
+      <span>MEMUAT...</span>
+    </div>
+  </div>
+
+  <!-- Dark Mode Toggle -->
+  <div class="theme-toggle">
+    <i class="bi bi-moon-fill" id="theme-icon"></i>
+  </div>
+
+  <!-- Navbar Megah -->
+  <nav id="navbar" class="navbar navbar-expand-lg fixed-top glass-nav">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">
+        <img src="assets/images/logo-gold.png" alt="Logo" class="logo">
+        SMP MUHAMMADIYAH DARUL ARQOM
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#beranda"><i class="bi bi-house"></i> Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#profil"><i class="bi bi-building"></i> Profil</a></li>
+          <li class="nav-item"><a class="nav-link" href="#program"><i class="bi bi-star"></i> Program</a></li>
+          <li class="nav-item"><a class="nav-link" href="#galeri"><i class="bi bi-images"></i> Galeri</a></li>
+          <li class="nav-item"><a class="nav-link" href="#kontak"><i class="bi bi-telephone"></i> Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Video Background -->
+  <section id="beranda" class="hero-video">
+    <video autoplay muted loop class="video-bg">
+      <source src="assets/video/hero.mp4" type="video/mp4">
+    </video>
+    <div id="particles-js"></div>
+    <div class="hero-content text-center text-white">
+      <h1 class="display-1 fw-bold gold-text" data-aos="zoom-in">SMP MUHAMMADIYAH</h1>
+      <h2 class="display-4 gold-text" data-aos="zoom-in" data-aos-delay="200">Darul Arqom Karanganyar</h2>
+      <p class="lead" data-aos="fade-up" data-aos-delay="400">
+        Mewujudkan Generasi Qurani, Berkarakter, dan Berprestasi
+      </p>
+      <button class="btn btn-gold btn-lg mt-3" data-aos="fade-up" data-aos-delay="600">
+        <i class="bi bi-arrow-down"></i> Jelajahi
+      </button>
+    </div>
+  </section>
+
+  <!-- Profil Megah -->
+  <section id="profil" class="py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6" data-aos="fade-right">
+          <div class="glass-card p-4">
+            <h2 class="gold-text mb-4">Profil Sekolah</h2>
+            <p class="lead">Sekolah unggulan yang menggabungkan pendidikan islam modern dengan teknologi terkini.</p>
+            <ul class="list-unstyled">
+              <li><i class="bi bi-check-circle-fill gold-text"></i> Akreditasi A</li>
+              <li><i class="bi bi-check-circle-fill gold-text"></i> 100% Lulusan Unggul</li>
+              <li><i class="bi bi-check-circle-fill gold-text"></i> Fasilitas 5 Bintang</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left">
+          <div class="video-wrapper">
+            <video controls class="rounded-3 shadow-lg">
+              <source src="assets/video/profil.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Program Unggulan -->
+  <section id="program" class="py-5 bg-dark text-white">
+    <div class="container">
+      <h2 class="text-center gold-text mb-5" data-aos="fade-up">Program Megah Kami</h2>
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="flip-left">
+          <div class="program-card">
+            <div class="card-icon">
+              <i class="bi bi-book"></i>
+            </div>
+            <h4>Tahfidz Qur'an</h4>
+            <p>Program intensif hafalan Qur'an dengan guru berijazah</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="flip-left" data-aos-delay="200">
+          <div class="program-card">
+            <div class="card-icon">
+              <i class="bi bi-code-slash"></i>
+            </div>
+            <h4>STEM & Coding</h4>
+            <p>Lab komputer 4K dengan kurikulum Silicon Valley</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="flip-left" data-aos-delay="400">
+          <div class="program-card">
+            <div class="card-icon">
+              <i class="bi bi-trophy"></i>
+            </div>
+            <h4>Prestasi Nasional</h4>
+            <p>Juara olimpiade sains & qur'an tingkat nasional</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeri HD -->
+  <section id="galeri" class="py-5">
+    <div class="container">
+      <h2 class="text-center gold-text mb-5" data-aos="fade-up">Galeri 4K</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item" data-aos="zoom-in">
+          <img src="https://smpdarularqom.sch.id/wp-content/uploads/cache/2016/12/Extra-Tenis-Meja-1/1610907575.jpg" class="img-fluid">
+          <div class="overlay">
+            <i class="bi bi-zoom-in"></i>
+          </div>
+        </div>
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+          <img src="https://smpdarularqom.sch.id/wp-content/uploads/cache/2017/09/IMG_0561/2417217601.jpg" class="img-fluid">
+          <div class="overlay">
+            <i class="bi bi-zoom-in"></i>
+          </div>
+        </div>
+        <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+          <img src="https://smpdarularqom.sch.id/wp-content/uploads/cache/2017/09/IMG_1343/664537445.jpg" class="img-fluid">
+          <div class="overlay">
+            <i class="bi bi-zoom-in"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontak & Map -->
+  <section id="kontak" class="py-5 bg-dark text-white">
+    <div class="container">
+      <h2 class="text-center gold-text mb-5" data-aos="fade-up">Hubungi Kami</h2>
+      <div class="row g-4">
+        <div class="col-lg-6" data-aos="fade-right">
+          <div class="glass-card p-4">
+            <h4 class="gold-text">Sosial Media</h4>
+            <div class="sosmed-megah">
+              <a href="https://tiktok.com/@smpmdarularqom" target="_blank" class="sosmed-item">
+                <i class="bi bi-tiktok"></i>
+                <span>@smpmdarularqom</span>
+              </a>
+              <a href="https://instagram.com/smpmdarularqom" target="_blank" class="sosmed-item">
+                <i class="bi bi-instagram"></i>
+                <span>@smpmdarularqom</span>
+              </a>
+              <a href="https://facebook.com/smpmdarularqom" target="_blank" class="sosmed-item">
+                <i class="bi bi-facebook"></i>
+                <span>SMP MD Arqom</span>
+              </a>
+            </div>
+            <hr class="gold">
+            <p><i class="bi bi-geo-alt-fill gold-text"></i> Jl. Raya Karanganyar KM 5, Jawa Tengah</p>
+            <p><i class="bi bi-telephone-fill gold-text"></i> 0271-1234-5678</p>
+            <p><i class="bi bi-envelope-fill gold-text"></i> info@smpmdarularqom.sch.id</p>
+          </div>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left">
+          <div class="map-wrapper">
+            <iframe src="https://share.google/cqcNlW2FzK2a2GNzQ" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" class="rounded-3"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Megah -->
+  <footer class="bg-black text-white py-4">
+    <div class="container text-center">
+      <p>&copy; 2025 SMP Muhammadiyah Darul Arqom Karanganyar. All rights reserved.</p>
+      <p class="gold-text">~ Mewujudkan Generasi Qurani & Berprestasi ~</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
